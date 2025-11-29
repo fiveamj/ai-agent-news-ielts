@@ -1,0 +1,21 @@
+[project]
+name = "ai-agent-news-ielts"
+version = "0.1.0"
+description = "Stage1 MVP: RSS-based IELTS study agent using CrewAI"
+requires-python = ">=3.13"
+readme = "README.md"
+
+dependencies = [
+    "crewai>=0.76.9",
+    "crewai-tools>=0.42.4",
+    "feedparser>=6.0.11",
+    "python-dotenv>=1.0.1",
+]
+
+[tool.uv]
+required-version = ">=0.4"
+
+[dependency-groups]
+dev = [
+    "ipykernel>=6.30.0",
+]
